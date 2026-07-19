@@ -1,0 +1,94 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* full page */
+.page{
+    display: flex;
+    height: 100vh;
+}
+
+/* navbar */
+nav .navbar{
+    background-color: pink;
+    height: 100vh;
+    width: 255px;
+}
+
+.media{
+    height: 150px;
+    line-height: 2;
+}
+
+.social-media{
+     font-size: 30px;
+    text-align: center;
+}
+
+.social-media a{
+    color: black;
+}
+
+.media p{
+    text-align: center;
+}
+
+.media p a{
+    color: black;
+}
+
+/* logo */
+.navbar .logo{
+    padding-left: 25px;
+}
+.navbar .logo img{
+    width: 150px;
+}
+
+/* menu */
+.navbar .menu{
+    padding-left: 25px;
+    padding-right: 40px;
+}
+
+.navbar .menu .nav-links{
+    list-style: none;
+    line-height: 2;
+}
+
+
+.menu .nav-links a{
+    text-decoration: none;
+    color: black;
+}
+
+.menu .nav-links h4:hover{
+    background: hotpink;
+    border-radius: 10px;
+    width: 200px;
+    cursor: pointer;
+}
+
+.menu .nav-links .link-2 h4:hover .fa-angle-right , .link-3 h4:hover .fa-angle-right{
+    transform: rotate(90deg);
+}
+
+.menu .nav-links .drop-down-1 , .drop-down-2{
+    list-style: none;
+    line-height: 2;
+}
+
+.menu .nav-links .link-2:hover .drop-down-1 , .link-3:hover .drop-down-2{
+    display: block;
+}
+
+.menu .nav-links .drop-down-1 , .drop-down-2{
+    display: none;
+}
+
+.menu .nav-links .link-2 .drop-down-1 li:hover , .link-3 .drop-down-2 li:hover{
+    padding-left: 5px;
+}
+
